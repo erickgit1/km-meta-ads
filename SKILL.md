@@ -7,6 +7,8 @@ description: Padrão da agência KM (Erick) para analisar, otimizar e criar camp
 
 Skill viva: o Erick vai atualizando estas regras. Quando ele der uma regra nova ou corrigir algo, **adicione aqui** (seção certa + linha no Histórico) e avise que a skill foi atualizada.
 
+**Backup no GitHub:** a skill fica salva no repositório privado `erickgit1/km-meta-ads` (https://github.com/erickgit1/km-meta-ads). Toda vez que atualizar este arquivo, subir a versão nova lá (não há git/gh no PC: copiar o SKILL.md para a pasta da sessão → no Chrome dele, abrir `github.com/erickgit1/km-meta-ads/upload/main` → enviar o arquivo → commit "Atualiza skill (DD.MM.AA)") e avisar que foi salvo.
+
 ## 1. Regras fixas (nunca quebrar sem pedido explícito)
 
 ### Nomenclatura (tudo em MAIÚSCULO)
@@ -159,3 +161,4 @@ Depois de terminar tudo, **antes de dizer que está pronto**, voltar e conferir 
 - 27.11.26 — Revisão final obrigatória (segunda passada em tudo, pois a Meta reativa opções sozinha); catálogo sempre desconectado no criativo salvo aviso; checklist ampliado (mídia certa, copy, CTA, status).
 - 27.11.26 — Conferir status ativo em campanha, conjunto e cada anúncio (duplicata vem pausada) antes de dizer que está no ar; reler interesses (ele pode ter adicionado); público de 8-10 mil p/ R$ 8,50/dia = ok.
 - 27.11.26 — Conta sem histórico: perguntar gênero, idade, cidade/raio, orçamento, ABO/CBO, posicionamento, objetivo, interesses, identidade, criativos e datas antes de criar.
+- 28.11.26 — Skill salva no GitHub (repositório privado erickgit1/km-meta-ads); subir lá a cada atualização.
